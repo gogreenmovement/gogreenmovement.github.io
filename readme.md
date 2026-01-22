@@ -1,5 +1,5 @@
 <p align="center" >
-  <img src="assets/ggmlogo.jpg" alt="Go Green Movement Logo" width="160" style="border-radius: 50%;">
+  <img src="assets/ggmlogo.jpg" alt="Go Green Movement Logo" width="160" style="border-radius: 20px;">
 </p>
 
 <h1 align="center">🌱 Go Green Movement</h1>
@@ -125,3 +125,4 @@ Go Green Movement actively collaborates with:
 <p align="center">
   © Go Green Movement — Protecting Nature, Empowering Communities
 </p>
+
