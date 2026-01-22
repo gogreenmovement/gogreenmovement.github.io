@@ -10,10 +10,11 @@ const DATA = {
     whatsappMessage: "Quickest response: WhatsApp",
     socialLinks: {
         facebook: "https://www.facebook.com/share/1BzsWmWYrn/",
-        instagram: "https://instagram.com/gogreenmovement",
+        instagram: "https://www.instagram.com/gogreenmovement.official/",
         whatsapp: "https://chat.whatsapp.com/EGmKtVOqm0cEfUCMDm7m6S"
     },
     footer: "© 2026 Go Green Movement | Protecting our Planet"
 };
 
 // export default DATA;
+
