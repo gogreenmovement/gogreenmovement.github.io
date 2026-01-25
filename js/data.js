@@ -13,6 +13,7 @@ const DATA = {
         instagram: "https://www.instagram.com/gogreenmovement.official/",
         whatsapp: "https://chat.whatsapp.com/EGmKtVOqm0cEfUCMDm7m6S"
     },
+    membershipUrl: "https://docs.google.com/forms/d/e/1FAIpQLScLGQCVF88hPbcELS5BJdxc4l1mBO_J2tLH68LPTo7gKxtjhA/viewform?embedded=true",
     footer: "© 2026 Go Green Movement | Protecting our Planet"
 };
 

@@ -9,6 +9,12 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('whatsapp-line').textContent = DATA.whatsappMessage;
     document.getElementById('footer').textContent = DATA.footer;
 
+    // Membership Button
+    const membershipBtn = document.getElementById('membership-btn');
+    if (membershipBtn && DATA.membershipUrl) {
+        membershipBtn.href = DATA.membershipUrl;
+    }
+
     // Load Logo
     const logoImg = document.getElementById('logo');
     if (DATA.logoPath) {

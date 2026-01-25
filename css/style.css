@@ -238,6 +238,51 @@ button#submit-btn:disabled {
     box-shadow: none;
 }
 
+.membership-section {
+    margin: 24px 0 32px;
+}
+
+.btn-membership {
+    display: block;
+    width: 100%;
+    padding: 18px 24px;
+    background: linear-gradient(135deg, var(--primary), #0ea5e9);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 16px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 10px 20px rgba(16, 185, 129, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-membership::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: 0.5s;
+}
+
+.btn-membership:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 15px 30px rgba(16, 185, 129, 0.4);
+}
+
+.btn-membership:hover::after {
+    left: 100%;
+}
+
+.btn-membership:active {
+    transform: translateY(-2px);
+}
+
 .social-section {
     border-top: 1px solid var(--glass-border);
     padding-top: 32px;
